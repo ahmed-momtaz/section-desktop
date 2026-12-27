@@ -1,0 +1,47 @@
+{
+  "author": "Ahmed Momtaz",
+  "build": {
+    "appId": "com.section.desktop",
+    "files": [
+      "main.js",
+      "icon.png",
+      "icon.ico",
+      "package.json"
+    ],
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Section-Setup-${version}.exe",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "oneClick": false,
+      "perMachine": false,
+      "shortcutName": "Section"
+    },
+    "productName": "Section",
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        {
+          "arch": [
+            "x64"
+          ],
+          "target": "nsis"
+        }
+      ]
+    }
+  },
+  "description": "Section desktop app for Windows",
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "name": "section-desktop",
+  "private": true,
+  "scripts": {
+    "dist": "electron-builder --win nsis",
+    "start": "electron ."
+  },
+  "version": "1.0.0"
+}
