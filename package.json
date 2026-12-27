@@ -40,7 +40,7 @@
   "name": "section-desktop",
   "private": true,
   "scripts": {
-    "dist": "electron-builder --win nsis",
+    "dist": "electron-builder --win nsis --publish never",
     "start": "electron ."
   },
   "version": "1.0.0"
