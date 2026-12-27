@@ -1,7 +1,7 @@
 const { app, BrowserWindow, shell, Menu } = require('electron');
 const path = require('path');
 
-const SECTION_URL = 'https://muse.ai/s/section-xgxk76wxmy1txas/KZC9Th_TXxkBjkyNX2ObgdUjoskt-s9SZPdWzmaGyfQ';
+const SECTION_URL = 'https://section-lime.vercel.app';
 
 let mainWindow = null;
 
@@ -26,7 +26,7 @@ function createWindow() {
   mainWindow.loadURL(SECTION_URL);
 
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
-    if (url.startsWith('https://muse.ai/')) {
+    if (url.startsWith('https://section-lime.vercel.app/')) {
       return { action: 'allow' };
     }
     shell.openExternal(url);
